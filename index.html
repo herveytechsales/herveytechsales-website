@@ -59,15 +59,16 @@ h1{font-size:clamp(40px,6vw,68px)}
 
 section{padding-block:92px}
 .lead{font-size:20px;color:var(--slate);max-width:36em;margin-top:18px}
-.class .wrap{display:grid;grid-template-columns:1.1fr 1fr;gap:72px;align-items:start}
+.class .wrap{display:grid;grid-template-columns:minmax(0,440px) minmax(0,1fr);gap:64px;align-items:start}
 .class .full{grid-column:1/-1;margin-bottom:-24px}
 .evt{font-size:28px;letter-spacing:-.015em}
-.flyer{display:block;width:100%;height:auto;margin-bottom:36px;border-radius:4px}
+.flyer{display:block}
+.flyer img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid #ccd7e6}
 .dates{display:flex;gap:40px;margin:36px 0}
 .date b{display:block;font-size:64px;font-weight:800;line-height:1;letter-spacing:-.04em;color:var(--navy)}
 .date span{font-size:18px;color:var(--slate)}
-.learn{padding:0;list-style:none;border-top:1px solid #ccd7e6}
-.learn li{padding:20px 0;border-bottom:1px solid #ccd7e6}
+.learn{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);gap:40px;padding:0;list-style:none}
+.learn li{padding-top:20px;border-top:1px solid #ccd7e6}
 .learn p{color:var(--slate)}
 .panel{background:var(--navy);color:#fff;padding:36px;border-radius:4px}
 .panel h3{font-size:26px;letter-spacing:-.01em}
@@ -132,6 +133,7 @@ footer a:not(.btn):hover{color:var(--orange)}
  .blog article{gap:14px;padding:32px 0}
  .class .full{margin-bottom:-16px}
  .panel{padding:28px 22px}
+ .info{order:1}.flyer{order:2;max-width:460px}.learn{order:3;grid-template-columns:minmax(0,1fr);gap:20px}
 }
 @media(max-width:480px){.acts .btn{width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.climb li{animation:none}}
@@ -159,18 +161,12 @@ footer a:not(.btn):hover{color:var(--orange)}
 
 <section class="class" id="events"><div class="wrap">
   <h2 class="full">Upcoming events</h2>
-  <div>
+  <!-- Event flyer: replace event.jpg in GitHub to change the picture -->
+  <a class="flyer" href="event.jpg" target="_blank" rel="noopener"><img src="event.jpg" width="1080" height="1920" loading="lazy" alt="Flyer: Tech Sales Masterclass, 19 and 21 January 2027, 7pm. Covers tech sales skills, live practice, certification after training, CV and interview coaching, AI tools and job placement assistance."></a>
+  <div class="info">
     <h3 class="evt">Hervey Tech Sales Academy Master Class</h3>
     <p class="lead">A free live class for anyone who wants to work in technology and would rather talk to people than write software.</p>
     <div class="dates"><div class="date"><b>19</b><span>Tuesday<br>January 2027<br>7pm Nigeria time</span></div><div class="date"><b>21</b><span>Thursday<br>January 2027<br>7pm Nigeria time</span></div></div>
-    <!-- Event flyer: upload a picture named event.jpg to GitHub and it appears here -->
-    <img class="flyer" src="event.jpg" alt="Master Class flyer" onerror="this.remove()">
-    <ul class="learn">
-      <li><h4>What B2B tech sales involves</h4><p>What the job is, who you sell to and what a working day looks like.</p></li>
-      <li><h4>How top sales reps work</h4><p>The AI tools and daily habits that strong Sales Development Reps rely on.</p></li>
-      <li><h4>How to get interviews</h4><p>Ways to present the experience you already have to employers.</p></li>
-    </ul>
-  </div>
   <div class="panel" id="register">
     <h3>Register for a class</h3>
     <p>There are two separate classes. Both start at 7pm Nigeria time (WAT). Choose your date in the registration form.</p>
@@ -182,6 +178,12 @@ footer a:not(.btn):hover{color:var(--orange)}
     <small>The form opens in Google Forms. Have your email address and WhatsApp number ready.</small>
     <a class="ask" data-wa="Hello Hervey Tech Sales Academy, I have a question about the Master Class.">Ask a question on WhatsApp</a>
   </div>
+  </div>
+    <ul class="learn">
+      <li><h4>What B2B tech sales involves</h4><p>What the job is, who you sell to and what a working day looks like.</p></li>
+      <li><h4>How top sales reps work</h4><p>The AI tools and daily habits that strong Sales Development Reps rely on.</p></li>
+      <li><h4>How to get interviews</h4><p>Ways to present the experience you already have to employers.</p></li>
+    </ul>
 </div></section>
 
 <section class="train" id="training"><div class="wrap">
@@ -250,7 +252,7 @@ footer a:not(.btn):hover{color:var(--orange)}
     <div><span>Email</span><a href="mailto:info@herveytechsales.com">info@herveytechsales.com</a></div>
   </address>
   <div class="end"><span>© <span id="yr">2027</span> Hervey Tech Sales Academy</span>
-    <div><a href="https://www.instagram.com/herveytechsales/">Instagram</a><a href="https://www.linkedin.com/company/hervey-tech-sales">LinkedIn</a><a href="https://x.com/Herveytechsales">X</a></div></div>
+    <div><a href="https://lnkd.in/p/et3Uy2NX" target="_blank" rel="noopener">LinkedIn</a><a href="https://x.com/Herveytechsales">X</a></div></div>
 </div></footer>
 
 <script>
